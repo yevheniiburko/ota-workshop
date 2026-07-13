@@ -49,7 +49,10 @@
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/57ead7b1-fcb9-47c9-9d97-bd11a55e5bb9"
+      "url": "https://u.expo.dev/57ead7b1-fcb9-47c9-9d97-bd11a55e5bb9",
+      "requestHeaders": {
+        "expo-channel-name": "prebuild"
+      }
     }
   }
 }
