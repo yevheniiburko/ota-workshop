@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "ota-workshop-configured",
-    "slug": "ota-workshop-configured",
+    "name": "ota-demo-app",
+    "slug": "ota-demo-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "otaworkshopconfigured",
+    "scheme": "otademoapp",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
@@ -17,8 +17,7 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false,
-      "package": "com.yevheniiburko.otaworkshopconfigured"
+      "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
@@ -26,7 +25,6 @@
     },
     "plugins": [
       "expo-router",
-      "./plugins/withAndroidBuildMemory",
       [
         "expo-splash-screen",
         {
@@ -43,17 +41,14 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "57ead7b1-fcb9-47c9-9d97-bd11a55e5bb9"
+        "projectId": "1370e1be-8ca5-4b82-ae97-e3c9cd6e42b1"
       }
     },
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/57ead7b1-fcb9-47c9-9d97-bd11a55e5bb9",
-      "requestHeaders": {
-        "expo-channel-name": "prebuild"
-      }
+      "url": "https://u.expo.dev/1370e1be-8ca5-4b82-ae97-e3c9cd6e42b1"
     }
   }
 }
