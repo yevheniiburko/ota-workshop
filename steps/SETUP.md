@@ -1,5 +1,5 @@
 ```
-yarn create ota-demo-app
+npx create-expo-app@latest ota-demo-app
 ```
 ```
 eas update:configure
