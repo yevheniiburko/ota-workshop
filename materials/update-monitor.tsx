@@ -11,23 +11,22 @@ export function UpdateMonitor() {
   const promptedRef = useRef(false);
 
   useEffect(() => {
-    if (__DEV__ || !Updates.isEnabled) {
+    if (!Updates.isEnabled) {
       return;
     }
     void Updates.checkForUpdateAsync().catch(() => {
-      // ignore network / no-update errors in workshop builds
     });
   }, []);
 
   useEffect(() => {
-    if (!isUpdateAvailable || __DEV__ || !Updates.isEnabled) {
+    if (!isUpdateAvailable || !Updates.isEnabled) {
       return;
     }
     void Updates.fetchUpdateAsync().catch(() => {});
   }, [isUpdateAvailable]);
 
   useEffect(() => {
-    if (!isUpdatePending || promptedRef.current || __DEV__ || !Updates.isEnabled) {
+    if (!isUpdatePending || promptedRef.current ||  !Updates.isEnabled) {
       return;
     }
 
